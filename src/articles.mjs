@@ -5,6 +5,61 @@ export const PUBLISHED = "2026-11-02"; // default date; newer articles set their
 
 export const ARTICLES = [
   {
+    slug: "selling-australian-craft-gin-and-spirits-in-japan",
+    cat: "Sectors",
+    date: "2026-11-30",
+    title: "Selling Australian craft gin and spirits in Japan",
+    seoTitle: "Selling Australian craft gin and spirits in Japan",
+    description: "A guide for Australian craft distillers: how the Japanese spirits market works, labelling, channels, what buyers look for and how to find the right importer.",
+    excerpt: "Japan has a sophisticated bar culture and a strong appetite for craft spirits with a story. Here is what Australian distillers need to know before approaching Japanese buyers.",
+    mins: 7,
+    body: `
+<p>Japan has a deep drinking culture, a well-trained bartending scene and consumers who enjoy craft products with a clear story. Gin in particular has found a keen audience, and drinkers are open to new botanical profiles. But Japan also has its own respected whisky, shochu and gin producers, so an Australian distillery needs a clear reason for a buyer to choose it.</p>
+
+<h2>Why Australian craft spirits can find a place</h2>
+<ul>
+<li><strong>Native botanicals and place.</strong> Ingredients that are distinctly Australian give bartenders and shoppers something new to talk about, provided you can explain them simply.</li>
+<li><strong>Craft and small batch credentials.</strong> Japanese buyers respect makers who care about process and can describe it in detail.</li>
+<li><strong>Cocktail culture.</strong> Spirits that work well in a classic serve, or in a simple highball style drink, are easier for bars to adopt.</li>
+</ul>
+
+<h2>Who actually buys</h2>
+<p>The main routes to market for craft spirits are:</p>
+<ul>
+<li><strong>Bars and restaurants:</strong> influential, and a good place to build reputation. Bartenders talk to each other, and a respected bar listing helps other doors open. These are usually reached through specialist importers and wholesalers that supply the on-premise trade.</li>
+<li><strong>Specialty liquor shops:</strong> value a clear story, a distinct flavour and staff who can explain it.</li>
+<li><strong>Department stores:</strong> suit premium, giftable bottles with strong presentation.</li>
+<li><strong>Online retailers:</strong> a growing channel, where tasting notes, photography and a clear Japanese description matter a great deal.</li>
+</ul>
+<p>Decide which of these suits your range and volumes. It determines which importer you should approach. Our guide to <a href="/insights/selling-australian-wine-in-japan/">selling Australian wine in Japan</a> covers many of the same channel questions and is worth reading alongside this one.</p>
+
+<h2>Importing alcohol into Japan</h2>
+<p>Alcohol is regulated more closely than most foods. The company importing your spirits needs the right licences to import and sell alcohol in Japan, files the import notification for each shipment and manages customs, liquor tax and consumption tax. These taxes are paid in Japan and become part of the final shelf price. Tariff treatment under JAEPA depends on the product, so ask for the current position for your spirit and what proof of Australian origin your importer needs. On the Australian side, check current export requirements for alcohol products and for Japan. Because rules change, confirm the details with your importer and the relevant authorities rather than relying on a general guide.</p>
+
+<h2>The Japanese label</h2>
+<p>Spirits sold in Japan need a Japanese label, usually a sticker applied by the importer to your existing bottle. It typically covers the product type, alcohol content, volume, country of origin, the importer's name and address, and a notice about alcohol and drinking by minors. Leave clear space on your back label for it. Your importer will also advise on how terms such as gin, craft or distilled are treated, so check your claims early. See our guide to <a href="/insights/japanese-labelling-basics/">Japanese labelling and packaging basics</a> for the wider picture.</p>
+
+<h2>What Japanese spirits buyers look for</h2>
+<ul>
+<li><strong>A clear point of difference:</strong> botanicals, base spirit, method and the people behind it, explained in a few lines.</li>
+<li><strong>Consistency and supply:</strong> bars and shops want to list a product they can reorder reliably, batch after batch.</li>
+<li><strong>Serving suggestions:</strong> how to drink it, with a simple recipe or two that suit local tastes.</li>
+<li><strong>Presentation:</strong> a bottle that looks right on a back bar or in a gift box, and sturdy packaging for the trip.</li>
+<li><strong>Japanese materials:</strong> tasting notes, a technical sheet and your story in Japanese. See <a href="/insights/what-japanese-importers-look-for/">what Japanese importers look for before they say yes</a>.</li>
+</ul>
+
+<h2>Pricing and finding an importer</h2>
+<p>Craft spirits can become expensive once freight, taxes and several margins are added. Work backwards from the price a Japanese bar or shopper would pay before you set your export price, using our guide to <a href="/insights/pricing-your-product-for-japan/">pricing your product for Japan</a>. Then look for importers that already carry craft spirits and sell to the channel you want, rather than the biggest names. Our guide on <a href="/insights/find-a-japanese-importer-or-distributor/">how to find a Japanese importer</a> shows how.</p>
+
+<p>We help Australian distillers find and approach the right Japanese buyers, and handle the conversation in Japanese. See our <a href="/sectors/wine-spirits-and-craft-beer/">wine, spirits and craft beer</a> page, check your readiness with the <a href="/japan-fit/">Japan fit check</a>, or <a href="/contact/">book a free call</a>.</p>`,
+    faqs: [
+      ["Can I sell Australian craft gin in Japan?", "Yes, many Australian distillers do. You will need a Japanese importer with the right alcohol licences, a Japanese label and a clear story that sets your gin apart from the many options already available."],
+      ["Does my gin need a Japanese label?", "Yes. Alcohol sold in Japan needs a Japanese label covering details such as product type, alcohol content, volume, country of origin and the importer's details. It is usually a sticker the importer applies to your existing bottle."],
+      ["Who imports spirits into Japan?", "A company in Japan that holds the licences needed to import and sell alcohol. That is usually a specialist importer, a wholesaler, or a larger retailer or restaurant group importing directly."],
+      ["Are there tariffs on Australian spirits in Japan?", "Tariff treatment under JAEPA depends on the product. Japanese liquor tax and consumption tax also apply. Ask your importer for the current position on your spirit and what proof of origin they need."],
+    ],
+  },
+  {
     slug: "how-to-export-to-japan-from-australia",
     cat: "Market entry",
     date: "2026-11-17",
