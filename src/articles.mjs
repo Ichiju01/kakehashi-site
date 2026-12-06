@@ -5,6 +5,68 @@ export const PUBLISHED = "2026-11-02"; // default date; newer articles set their
 
 export const ARTICLES = [
   {
+    slug: "japanese-gift-seasons-for-exporters",
+    cat: "Market entry",
+    date: "2026-12-07",
+    title: "Japanese gift seasons and what they mean for exporters",
+    seoTitle: "Japanese gift seasons: a guide for exporters",
+    description: "Japan has major gifting seasons that shape when buyers choose products. Learn how Ochugen, Oseibo and other occasions affect timing, packaging and your export plan.",
+    excerpt: "Gifting is a large part of Japanese retail, and it runs on a calendar. Here is how the main gift seasons affect when buyers decide, how products are packaged and when you should start.",
+    mins: 7,
+    body: `
+<p>Gift giving is woven into Japanese social and business life, and a good part of retail is organised around it. For an exporter this has a practical consequence: buyers plan their ranges months ahead of each gifting season, and a product that misses the planning window can wait a long time for the next one. This guide explains the main seasons and how to work with the calendar rather than against it.</p>
+
+<h2>The two big seasons: Ochugen and Oseibo</h2>
+<p><strong>Ochugen</strong> is the mid-year gift season, in the middle of the year. <strong>Oseibo</strong> is the year-end gift season, and it is generally the larger of the two. In both, people send gifts to relatives, business contacts, customers and anyone they feel they owe thanks. Food, drink, beauty items and household goods are all common choices.</p>
+<p>Department stores, online retailers and food companies build dedicated catalogues and displays for these seasons. Products that suit a gift set, such as honey, olive oil, wine, confectionery or skincare, are often featured.</p>
+
+<h2>Other occasions that matter</h2>
+<ul>
+<li><strong>New Year:</strong> a time for special foods and gifts, with its own displays and set menus.</li>
+<li><strong>Valentine's Day and White Day:</strong> major occasions for confectionery and small gifts, with White Day a month after Valentine's Day.</li>
+<li><strong>Mother's Day and Father's Day:</strong> gifts in categories such as drinks, flowers, food and beauty.</li>
+<li><strong>Christmas:</strong> a strong season for cakes, sparkling wine and festive food.</li>
+<li><strong>Souvenirs (omiyage):</strong> gifts brought back from a trip, which supports food that is individually wrapped and easy to share.</li>
+</ul>
+<p>Not every product suits every occasion. Pick one or two that fit your product and plan around them first.</p>
+
+<h2>Work backwards from the season</h2>
+<p>Buyers who serve a gifting season usually decide on their ranges well before it starts, because catalogues must be printed, displays designed and stock ordered. Your product also needs time to ship, clear import checks and be labelled for Japan. Put those together and the real deadline for a gift season is much earlier than most exporters expect.</p>
+<p>A practical approach is to choose your target season, then work back through shipping, labelling, buyer decision and your first conversations, and ask your importer or buyer where each deadline falls. If a season is already too close, aim for the next one rather than rushing a poor first impression.</p>
+
+<h2>Packaging for gifts</h2>
+<p>Presentation counts more in a gift than in an everyday purchase. Buyers often ask about:</p>
+<ul>
+<li><strong>Gift boxes and sets:</strong> a ready-to-give pack, or the option to bundle products into one.</li>
+<li><strong>Wrapping and appearance:</strong> clean, undamaged outer packs and a tidy look.</li>
+<li><strong>Size:</strong> sizes that are easy to carry and send, and a price that fits typical gift budgets.</li>
+<li><strong>Shelf life:</strong> enough remaining time that the recipient can enjoy it, since the gift is bought some weeks before it is received.</li>
+</ul>
+<p>Japan also has detailed rules for labelling food and other products. Your own gift packaging still needs the required Japanese label, so read our guide to <a href="/insights/japanese-labelling-basics/">Japanese labelling basics</a> before you finalise designs.</p>
+
+<h2>Tell a story</h2>
+<p>Gifts carry meaning, so the story behind a product is often part of the appeal. A short, clear explanation in Japanese of where the product comes from, who makes it and why it is special helps a buyer and helps a shopper choose it. See <a href="/insights/what-japanese-importers-look-for/">what Japanese importers look for</a> for how buyers judge a product.</p>
+
+<h2>Pricing for gifts</h2>
+<p>Gift shoppers tend to buy within familiar price bands, so your product often needs to fit a band that retailers already use. Work out your price from your door to the Japanese shelf and see whether it lands in a sensible band. Our guide to <a href="/insights/pricing-your-product-for-japan/">pricing your product for Japan</a> explains the steps.</p>
+
+<h2>What to do next</h2>
+<ul>
+<li>Decide whether your product genuinely suits gifting, or is better as an everyday item.</li>
+<li>Choose a target season and map the dates backwards.</li>
+<li>Prepare a gift-ready pack, or a plan for one, and a short product story in Japanese.</li>
+<li>Talk to potential buyers about their calendar early, and keep following up.</li>
+</ul>
+
+<p>We help Australian producers find the right Japanese buyers and handle the conversation in Japanese, including the timing questions. Try our <a href="/japan-fit/">Japan fit check</a> or <a href="/contact/">book a free call</a>.</p>`,
+    faqs: [
+      ["What are the main gift seasons in Japan?", "The two largest are Ochugen in the middle of the year and Oseibo at the end of the year. Other important occasions include New Year, Valentine's Day, White Day, Mother's Day, Father's Day and Christmas."],
+      ["How early should I start for a gift season?", "Earlier than most exporters expect. Buyers plan ranges well ahead, and your product also needs time to ship, clear import checks and be labelled. Ask your buyer or importer for their dates and work backwards."],
+      ["Does my product need special gift packaging?", "It helps. Many buyers like a ready-to-give pack or set, with clean presentation and a suitable size and price. Your packaging still needs to meet the Japanese labelling requirements, so check with your importer."],
+      ["Are gift seasons only relevant to food?", "No. Food and drink are common, but beauty products, household goods, fashion and lifestyle items are also given as gifts, so it is worth checking whether your category has a seasonal pattern."],
+    ],
+  },
+  {
     slug: "how-to-export-to-japan-from-australia",
     cat: "Market entry",
     date: "2026-11-17",
