@@ -5,6 +5,70 @@ export const PUBLISHED = "2026-11-02"; // default date; newer articles set their
 
 export const ARTICLES = [
   {
+    slug: "japanese-gift-seasons-for-exporters",
+    cat: "Sectors",
+    date: "2026-12-14",
+    title: "Japanese gift seasons: what ochugen, oseibo and other occasions mean for Australian exporters",
+    seoTitle: "Japanese gift seasons for Australian exporters",
+    description: "Gift giving drives a large part of Japanese retail. Learn the main gift seasons, how to plan for them and how to prepare your product and packaging as an Australian exporter.",
+    excerpt: "Gifting shapes what Japanese buyers order and when. Understanding the main gift seasons helps you time your approach and present your product the right way.",
+    mins: 7,
+    faqs: [
+      ["What are the main gift seasons in Japan?", "The two biggest are ochugen, a mid-year gift usually given in summer, and oseibo, a year-end gift given in December. Other occasions include Valentine's Day and White Day, Mother's Day and Father's Day, the New Year period, and personal gifts such as souvenirs, weddings and thank-you gifts."],
+      ["When should I approach Japanese buyers about a gift season?", "Much earlier than most Australian businesses expect. Gift ranges are usually planned and catalogues produced many months before the season, so ask a buyer which season they are planning for and work back from there."],
+      ["Do I need special packaging for the Japanese gift market?", "Often, yes. Presentation matters a great deal. A neat box, clean finish and a clear sense of quality can matter as much as the product. Ask your importer what formats suit the channel you are aiming for."],
+      ["Which Australian products suit gifting in Japan?", "Products that are easy to share, keep well, travel well and look good tend to suit. Food and drink, honey and other pantry items, skincare, and well-made lifestyle goods are common gift categories, but fit depends on the product and the buyer."],
+    ],
+    body: `
+<p>Gift giving is woven into everyday life in Japan, and it shapes what many Japanese retailers stock and when they order. For an Australian producer, understanding gift seasons can change how you time your approach, how you present your product and what you offer a buyer.</p>
+<p>This guide is general information. Seasons, formats and expectations vary by retailer and region, so use it as a starting point and ask your Japanese contact what applies to them.</p>
+
+<h2>Why gifting matters for exporters</h2>
+<p>In Japan, a gift is not an afterthought. People give gifts to thank colleagues, mark relationships, visit family and return favours, and they pay close attention to quality, packaging and the reputation of what they give. Department stores, specialty food shops and online retailers all organise parts of their year around these occasions.</p>
+<p>For you, that means two things. First, a product that works as a gift can open a channel that everyday shelf sales would not. Second, buyers often think in seasons, so a pitch that fits an upcoming season is easier to say yes to than a general one.</p>
+
+<h2>The main gift seasons</h2>
+<ul>
+<li><strong>Ochugen:</strong> a mid-year gift, traditionally given in summer to thank people for their support during the first half of the year. Retailers run dedicated summer gift catalogues and displays.</li>
+<li><strong>Oseibo:</strong> a year-end gift, given in December to show gratitude at the close of the year. It is one of the busiest gifting periods of all, and food, drink and presentation sets are especially popular.</li>
+<li><strong>The New Year period:</strong> a time for family gatherings and special food, and for seasonal items in gift form.</li>
+<li><strong>Valentine's Day and White Day:</strong> major occasions for sweets, chocolate and treats, with a particular culture of giving to colleagues and friends as well as partners.</li>
+<li><strong>Mother's Day, Father's Day and other family occasions:</strong> steady seasonal moments for food, drink, beauty and lifestyle goods.</li>
+<li><strong>Personal and everyday gifts:</strong> souvenirs, thank-you gifts, wedding and celebration gifts, and small presents between colleagues, which happen all year.</li>
+</ul>
+<p>Not every season suits every product. A craft spirit might suit a year-end gift set, while a skincare brand might suit a family occasion or a gift set of its own. Ask your buyer which seasons matter most in their channel.</p>
+
+<h2>Plan much earlier than you expect</h2>
+<p>Japanese retailers plan gift ranges well ahead. Catalogues are designed and printed, displays are booked and orders are placed many months before the season starts. That means a product pitched when a season is already close may simply miss it and wait for the next one.</p>
+<p>A practical way to work:</p>
+<ul>
+<li>ask your buyer which gift season they are planning for, and when they need to finalise their range;</li>
+<li>work back from that date to set your own deadlines for product details, photos, pricing and production;</li>
+<li>confirm lead times for production and shipping, so stock arrives in good time before the season, not during it;</li>
+<li>keep a note of the season dates each year, so your approach and your production plan stay in step with them.</li>
+</ul>
+
+<h2>What makes a product work as a gift</h2>
+<p>Buyers looking for gift products tend to think about a few things:</p>
+<ul>
+<li><strong>Presentation:</strong> a clean, well-finished pack that looks good when handed over. Condition matters, as a scuffed box or dented tin can count against a product.</li>
+<li><strong>A clear story:</strong> where it is from, who makes it and why it is special, told simply. Provenance carries weight in Japan.</li>
+<li><strong>Shelf life and storage:</strong> a gift needs time to be bought, given and enjoyed, so buyers pay attention to how long a product keeps.</li>
+<li><strong>Easy to give:</strong> a size, format or set that suits sharing, and a price point that fits typical gift ranges in the buyer's channel.</li>
+<li><strong>Safe and appropriate:</strong> products that meet Japanese rules and suit the occasion. For food and drink, see our guide to <a href="/insights/japanese-labelling-basics/">Japanese labelling and packaging basics</a>.</li>
+</ul>
+
+<h2>Gift sets and seasonal formats</h2>
+<p>Many gift buyers prefer sets or limited seasonal packs to single items. A selection of two or three related products in a neat box can suit a gift catalogue better than one product on its own. Before you invest in new packaging, ask your importer or buyer what formats and sizes sell in their channel, and whether they would prefer a set assembled in Australia or in Japan. Practical details such as how the set is packed, labelled and shipped need to be settled early, because every product in a set must meet the rules too.</p>
+
+<h2>Think about the whole year</h2>
+<p>Gift seasons create peaks, but buyers want suppliers who are reliable all year. A business that can plan around the calendar, communicate early and deliver on time is easier to work with, and more likely to be invited back for the next season. Our guide to <a href="/insights/what-japanese-importers-look-for/">what Japanese importers look for</a> covers the wider picture of what builds that trust, and <a href="/insights/pricing-your-product-for-japan/">pricing your product for Japan</a> will help you check that a gift range still works once every cost in the chain is counted.</p>
+
+<h2>Getting started</h2>
+<p>If you think your product could suit a Japanese gift season, begin with the basics: a clear product sheet, good photos, a simple story and a realistic production timeline. Then ask potential buyers which season they would plan you for. Our <a href="/insights/how-to-export-to-japan-from-australia/">complete guide to exporting to Japan</a> shows where this fits in the wider process.</p>
+<p>If you would like help working out which seasons and channels suit your product, and handling the conversation with Japanese buyers in Japanese, <a href="/contact/">book a free call</a> with our team. You can also start with our <a href="/japan-fit/">Japan fit check</a> or the <a href="/checklist/">Japan Export Readiness Checklist</a>.</p>`,
+  },
+  {
     slug: "how-to-export-to-japan-from-australia",
     cat: "Market entry",
     date: "2026-11-17",
