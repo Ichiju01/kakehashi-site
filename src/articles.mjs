@@ -5,6 +5,70 @@ export const PUBLISHED = "2026-11-02"; // default date; newer articles set their
 
 export const ARTICLES = [
   {
+    slug: "selling-australian-seafood-in-japan",
+    cat: "Sectors",
+    date: "2026-12-21",
+    title: "Selling Australian seafood in Japan: what producers need to know",
+    seoTitle: "Selling Australian seafood in Japan: a guide",
+    description: "A guide for Australian seafood producers entering Japan: what buyers expect, export rules in general terms, cold chain, channels and finding the right importer.",
+    excerpt: "Japan is one of the most demanding seafood markets in the world. Here is how Australian producers can prepare for the quality expectations, the paperwork and the buyers.",
+    mins: 7,
+    body: `
+<p>Japan has a deep seafood culture, and its buyers are among the most knowledgeable and exacting in the world. That makes it a hard market to enter, but also one where a producer with a genuinely good product and a reliable operation can build long relationships. This guide covers what Australian seafood producers should understand before approaching Japanese buyers.</p>
+
+<h2>What Japanese seafood buyers expect</h2>
+<p>Buyers in Japan pay attention to freshness, appearance, handling and consistency, often in more detail than producers expect. Common priorities include:</p>
+<ul>
+<li><strong>Quality and condition on arrival:</strong> how the product looks, smells and holds up after transport matters as much as how it was when it left Australia.</li>
+<li><strong>Species and specification:</strong> clear names, grades, sizes and cuts, so a buyer knows exactly what they are ordering.</li>
+<li><strong>Traceability:</strong> where and how the product was caught or farmed, and by whom.</li>
+<li><strong>Consistency:</strong> the same standard shipment after shipment, and reliable supply through the season.</li>
+<li><strong>Clear communication:</strong> quick, complete answers when something goes wrong, because in a perishable trade problems cannot wait.</li>
+</ul>
+
+<h2>Know your product and its story</h2>
+<p>Buyers want to understand what you are selling. Prepare specifications that cover species, grade, size range, pack format, how the product is processed and frozen or chilled, shelf life and storage conditions. A story about the fishery or farm, the region and your methods gives buyers something to tell their own customers, particularly in restaurants and specialty retail.</p>
+<p>Our guide to <a href="/insights/what-japanese-importers-look-for/">what Japanese importers look for</a> covers the wider checklist of information that builds confidence.</p>
+
+<h2>Export and import rules, in general terms</h2>
+<p>Seafood is a regulated export. In general, the Australian Government requires seafood exporters to meet export controls, and your establishment may need to be registered and your consignments accompanied by the right documents. Japan also applies food safety rules to imported seafood, and your importer files the import notification for each shipment.</p>
+<p>The details depend on the species, whether the product is wild-caught or farmed, and whether it is fresh, chilled or frozen. They also change over time. Check current requirements with the relevant Australian authority and with your importer before you commit to a shipment. Our guide to <a href="/insights/export-food-from-australia-to-japan/">exporting food from Australia to Japan</a> sets out the general process.</p>
+
+<h2>Cold chain and logistics</h2>
+<p>For perishable products, logistics is part of the product. Talk through these points with your importer and freight partners early:</p>
+<ul>
+<li>whether the product will travel frozen, chilled or live, and what that means for shelf life on arrival;</li>
+<li>how the product is packed, and how temperature is monitored from your facility to the buyer;</li>
+<li>transit time and the risk of delays, and who is responsible if something goes wrong;</li>
+<li>who handles clearance and delivery in Japan.</li>
+</ul>
+<p>A producer who has thought through the cold chain is far more convincing than one who leaves it to the buyer.</p>
+
+<h2>Labelling and packaging</h2>
+<p>Seafood sold in Japan needs a Japanese label with information such as the product name, origin, content, storage method and use-by information, and the importer's details. Requirements differ for frozen, chilled and processed products, so ask your importer what applies to yours. See our guide to <a href="/insights/japanese-labelling-basics/">Japanese labelling basics</a> for the general picture.</p>
+
+<h2>Channels to consider</h2>
+<ul>
+<li><strong>Restaurants and food service:</strong> often supplied through wholesalers and specialist importers, with a strong focus on quality and consistency.</li>
+<li><strong>Seafood wholesalers and markets:</strong> a traditional route in Japan, where relationships and reputation matter a great deal.</li>
+<li><strong>Supermarkets and retailers:</strong> higher volume, with standards on specification and price.</li>
+<li><strong>Specialty and premium retail:</strong> a good fit for a distinctive product with a clear story.</li>
+<li><strong>Online retailers:</strong> a growing option, particularly for frozen and value-added products.</li>
+</ul>
+<p>Decide which channel suits your product and volume first, because it determines which importer to approach.</p>
+
+<h2>Finding the right importer</h2>
+<p>Importers and wholesalers in the seafood trade often specialise by species, form or channel. Look for one that already handles products like yours and serves the customers you want. Be ready to show that you can supply consistently. For the process of finding and approaching them, see <a href="/insights/find-a-japanese-importer-or-distributor/">how to find a Japanese importer or distributor</a>.</p>
+
+<p>We help Australian producers find the right Japanese buyers and handle the conversation in Japanese. Learn more about our <a href="/sectors/seafood-meat-and-dairy/">seafood, meat and dairy</a> work, try the <a href="/japan-fit/">Japan fit check</a>, or <a href="/contact/">book a free call</a>.</p>`,
+    faqs: [
+      ["Do I need a licence to export seafood from Australia to Japan?", "Seafood is a regulated export, and exporters generally need to meet Australian export controls, which can include establishment registration and documentation for each consignment. Check current requirements with the relevant Australian authority before you ship."],
+      ["Is frozen or chilled seafood better for Japan?", "It depends on the species, the buyer and the transit time. Frozen products have a longer shelf life, while chilled products can suit premium channels. Discuss this with your importer and freight partner early."],
+      ["What do Japanese seafood buyers care about most?", "Quality and condition on arrival, clear specifications, traceability, consistency from shipment to shipment and fast, clear communication when problems arise."],
+      ["Do I need a Japanese label on seafood?", "Yes. Seafood sold in Japan needs a Japanese label with details such as the product name, origin, content, storage method and the importer's details. Your importer can confirm what applies to your product."],
+    ],
+  },
+  {
     slug: "how-to-export-to-japan-from-australia",
     cat: "Market entry",
     date: "2026-11-17",
