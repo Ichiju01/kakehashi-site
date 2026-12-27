@@ -5,6 +5,61 @@ export const PUBLISHED = "2026-11-02"; // default date; newer articles set their
 
 export const ARTICLES = [
   {
+    slug: "product-spec-sheet-for-japanese-buyers",
+    cat: "Market entry",
+    date: "2026-12-28",
+    title: "How to prepare a product spec sheet for Japanese buyers",
+    seoTitle: "Product spec sheet for Japanese buyers",
+    description: "What to put in a product specification sheet for Japanese importers and buyers: product details, ingredients, packaging, shelf life, logistics and documents, and why accuracy matters.",
+    excerpt: "A clear, accurate spec sheet is often the first thing a Japanese buyer reviews. Here is what to include and how to present it.",
+    mins: 6,
+    faqs: [
+      ["What is a product spec sheet?", "A spec sheet is a short document that gives a buyer the exact facts about your product: what it is, what is in it, how it is packed, how long it lasts and how it ships. Japanese buyers use it to judge fit and to prepare their own paperwork."],
+      ["Does the spec sheet need to be in Japanese?", "It is not always required for a first conversation, but a Japanese version makes it easier for buyers to share the product inside their company. Accuracy matters more than polish, so have any translation checked."],
+      ["How accurate does a spec sheet need to be?", "Very accurate. Japanese buyers check details carefully, and inconsistencies between your spec sheet, your pack and your other documents can slow or end a conversation. Update it whenever the product changes."],
+      ["Should I include pricing on the spec sheet?", "Keep price information on a separate document, so the spec sheet can be shared freely and stays accurate when prices change."],
+    ],
+    body: `
+<p>Before a Japanese buyer decides whether to meet you, taste your product or talk about an order, they will usually want to see the facts on paper. A good product specification sheet, often called a spec sheet, answers most of their early questions in one document. A poor one raises doubts before the conversation has started. This guide explains what to include and how to present it.</p>
+
+<h2>Why buyers care so much about the details</h2>
+<p>Japanese buyers and importers tend to be thorough. They need to check that your product is suitable for their customers, that it can pass Japanese import and labelling rules, and that you are an organised supplier. A complete, consistent spec sheet shows that you understand what is being asked of you. Our guide on <a href="/insights/what-japanese-importers-look-for/">what Japanese importers look for</a> explains the wider expectations.</p>
+
+<h2>What to include</h2>
+<ul>
+<li><strong>Product identity:</strong> product name, variant, range, and a short plain description of what it is and who it is for.</li>
+<li><strong>Ingredients and composition:</strong> a full ingredient list in order, including any additives, processing aids and allergens. For non-food products, a full list of components or ingredients.</li>
+<li><strong>Origin and production:</strong> where the product is made and, where relevant, where key ingredients come from, with a brief outline of the production method.</li>
+<li><strong>Pack details:</strong> unit size and weight, units per carton, carton dimensions and weight, and cartons per pallet.</li>
+<li><strong>Shelf life and storage:</strong> total shelf life, best-before or expiry format, and storage and transport conditions such as temperature.</li>
+<li><strong>Barcodes and codes:</strong> the barcode on the unit and carton, and any batch coding system.</li>
+<li><strong>Certifications and test results:</strong> any certifications you hold and analysis results you can share.</li>
+<li><strong>Supply information:</strong> minimum order quantity, production lead time and how much you can realistically supply.</li>
+<li><strong>Images:</strong> clear, high-quality photos of the product, the pack and the carton.</li>
+</ul>
+<p>Keep price information on a separate document so the spec sheet stays accurate and can be shared freely. Our guide to <a href="/insights/pricing-your-product-for-japan/">pricing your product for Japan</a> explains how to approach that side.</p>
+
+<h2>Keep it consistent</h2>
+<p>Buyers compare documents. If the weight on your spec sheet differs from the weight on the pack, or the ingredient list differs from the label, they will notice. Check every figure against the actual product, and update the sheet whenever you change a recipe, a pack size or a supplier. Where the product will need a Japanese label, accurate ingredient and origin information also makes it much easier for your importer to prepare it. See <a href="/insights/japanese-labelling-basics/">Japanese labelling and packaging basics</a> for what the label typically covers.</p>
+
+<h2>Format and presentation</h2>
+<ul>
+<li><strong>One to two pages</strong> for the main sheet, with extra detail in attachments if needed.</li>
+<li><strong>Plain, tidy layout</strong> with clear headings, rather than heavy design.</li>
+<li><strong>Metric units</strong> and clear date formats.</li>
+<li><strong>A Japanese version</strong> where possible, checked by a native speaker. A clear English sheet is a fine start, but a Japanese one is easier for a buyer to forward to colleagues.</li>
+<li><strong>A version date</strong> so everyone knows which copy is current.</li>
+</ul>
+
+<h2>Be honest about what you do not know yet</h2>
+<p>If you are still working out something, such as shelf life under shipping conditions, say so rather than guessing. Buyers respond better to a producer who is open about gaps than to one whose figures later change. Honest, steady communication is part of building trust, and it connects to the follow-up habits we describe in <a href="/insights/why-introductions-are-not-orders/">why introductions are not orders</a>.</p>
+
+<h2>Check regulatory points with your importer</h2>
+<p>Requirements for imported goods differ by product type and change over time. Use your spec sheet to gather the information your importer is likely to need, then confirm the current requirements with them and the relevant authorities before you ship.</p>
+
+<p>We help Australian producers prepare for buyer conversations and handle them in Japanese. Work through our <a href="/checklist/">Japan Export Readiness Checklist</a> to see where you stand, or <a href="/contact/">book a free call</a> with our team.</p>`,
+  },
+  {
     slug: "how-to-export-to-japan-from-australia",
     cat: "Market entry",
     date: "2026-11-17",
